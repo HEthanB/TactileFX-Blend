@@ -1,0 +1,54 @@
+{
+  "version": "v1",
+  "blocklist": [],
+  "data": [
+    {
+      "schema_version": "1.0.0",
+      "id": "ethans_qol_collection",
+      "name": "Ethan's QoL Collection",
+      "tagline": "Quality-of-life workflow tools for Blender",
+      "version": "1.0.1",
+      "type": "add-on",
+      "maintainer": "Ethan Busse",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.2.0",
+      "archive_url": "./Ethan%27sQOLCollection_v1.0.1.zip",
+      "archive_size": 18523,
+      "archive_hash": "sha256:dc55b85e1c82bbf1e36b6ddc54ee4818879d902e011081629ad8062b1d68224a"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "shots",
+      "name": "Shots!",
+      "tagline": "Shot, camera, preset, colorway, and batch render manager",
+      "version": "1.0.6",
+      "type": "add-on",
+      "maintainer": "Ethan Busse",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.2.0",
+      "archive_url": "./Shots%21_v1.0.6.zip",
+      "archive_size": 241379,
+      "archive_hash": "sha256:8aa3fb2bc89ff980bcd6055faa129b3fafed8e2c9cce7c5f006381f39173f75a"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "xbox_designer",
+      "name": "XBOX Designer",
+      "tagline": "JSON-driven XBOX design and colorway tools",
+      "version": "1.0.4",
+      "type": "add-on",
+      "maintainer": "Ethan Busse",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.2.0",
+      "archive_url": "./XBOX_Designer_v1.0.4.zip",
+      "archive_size": 22652,
+      "archive_hash": "sha256:62b2cbb3c68f88498a799bfd623723724f59c4cb1a1e652066a03da294c44540"
+    }
+  ]
+}
